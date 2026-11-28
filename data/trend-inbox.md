@@ -2,22 +2,22 @@
 
 Distinct post-ready stories saved locally. Nothing is posted automatically.
 
-Updated: 2026-11-28T10:39:47.901945+00:00
-Scanned: 2026-11-28T10:39:47.901945+00:00
+Updated: 2026-11-28T19:00:15.385000+00:00
+Scanned: 2026-11-28T19:00:15.385000+00:00
 Memory window: 72 hours
 
-## 1. Show HN: Started open source course for DevOps engineers with open governance
+## 1. Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh
 Source: Hacker News (discovery)
-Published: 2026-11-28T10:33:12+00:00 | Age: 0.1 hours
-Scanned: 2026-11-28T10:39:47.900017+00:00
-URL: https://damn.academy/?lang=en#/profession/devops
+Published: 2026-11-28T18:57:27+00:00 | Age: 0.0 hours
+Scanned: 2026-11-28T19:00:15.382589+00:00
+URL: https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop
 
-Hacker News discussion: https://news.ycombinator.com/item?id=50676369
+Hacker News discussion: https://news.ycombinator.com/item?id=50680837
 
-## 2. Telegram warns iPhone users of mass hacks; CEO says a website visit may suffice
+## 2. Telegram Issues Security warning to update iOS for iPhone users
 Source: Hacker News (discovery)
-Published: 2026-11-28T10:24:43+00:00 | Age: 0.3 hours
-Scanned: 2026-11-28T10:39:47.900017+00:00
-URL: https://dev.ua/en/news/durov-1795852825
+Published: 2026-11-28T18:55:58+00:00 | Age: 0.1 hours
+Scanned: 2026-11-28T19:00:15.382589+00:00
+URL: https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/
 
-Hacker News discussion: https://news.ycombinator.com/item?id=50676333
+Hacker News discussion: https://news.ycombinator.com/item?id=50680817
