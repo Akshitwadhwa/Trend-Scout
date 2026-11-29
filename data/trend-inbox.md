@@ -2,46 +2,30 @@
 
 Distinct post-ready stories saved locally. Nothing is posted automatically.
 
-Updated: 2026-11-29T10:42:36.523166+00:00
-Scanned: 2026-11-29T10:42:36.523166+00:00
+Updated: 2026-11-29T19:27:01.660488+00:00
+Scanned: 2026-11-29T19:27:01.660488+00:00
 Memory window: 72 hours
 
-## 1. 1M Data Centers in Space: Why the FCC Approved Elon Musk's Idiotic Ideas
+## 1. The Hugging Face Incident Was an Industrial Accident
 Source: Hacker News (discovery)
-Published: 2026-11-29T10:34:18+00:00 | Age: 0.1 hours
-Scanned: 2026-11-29T10:42:36.521684+00:00
-URL: https://emeraldbook.org/news/nov-2726/
+Published: 2026-11-29T19:22:47+00:00 | Age: 0.1 hours
+Scanned: 2026-11-29T19:27:01.658304+00:00
+URL: https://www.verysane.ai/p/the-hugging-face-incident-was-an-industrial-accident
 
-Hacker News discussion: https://news.ycombinator.com/item?id=50686632
+Hacker News discussion: https://news.ycombinator.com/item?id=50691160
 
-## 2. Chart of the Day: Jevons Losing Juice as Token Spend Flatlines
+## 2. A Fistful of Abstract Values: Crafting the Transformers Compilers Need [pdf]
 Source: Hacker News (discovery)
-Published: 2026-11-29T10:26:24+00:00 | Age: 0.3 hours
-Scanned: 2026-11-29T10:42:36.521684+00:00
-URL: https://paulkedrosky.com/chart-of-the-day-jevons-losing-juice-as-token-spend-flatlines/
+Published: 2026-11-29T19:13:48+00:00 | Age: 0.2 hours
+Scanned: 2026-11-29T19:27:01.658304+00:00
+URL: https://users.cs.utah.edu/~blg/publications/xsynth/kpfrdg-popl-2027.pdf
 
-Hacker News discussion: https://news.ycombinator.com/item?id=50686592
+Hacker News discussion: https://news.ycombinator.com/item?id=50691078
 
-## 3. Samsung to unveil its first humanoid robot: Tesla Optimus gets a new rival - India Today
-Source: India Today (discovery)
-Published: 2026-11-29T10:24:39+00:00 | Age: 0.3 hours
-Scanned: 2026-11-29T10:42:36.521684+00:00
-URL: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVh1bk45dXEzNkwyZjliX1VWbWRNaHVoYzVsYzVxVVdhLWJ4MnFrb3BJemhYczMyR2hCR0wxT0NIeWt3aXNvNlo3UkFOWUJYSWprei1CMUFfUXE1LXMyMFhYQXNtVlZrWE5BSzFNQXhjSDVmNWE5MDB3NEM1Um1WckRmZUlsb2Foa0dTeUxkakZKUDZFbVpzTTE1dUg0bFpLR0N3elBPbUFjNWQ5YnRydk1VQ3NUR0pUZ2dVTEFIX1loZlUxVEdhWnkzNjBtTm1XQ0NyZ0dFWdIB3AFBVV95cUxNUXZsRm9QcnZ2MlNDTTFaZmYzZlltazRUeUp6M0xUQmNBcjNwbWJqSThyV3VMOFRKRjRfUDhXRFhKNHBuVnIxMS1SX0tEOWtCd011OFZJQVJvMTViRFJTaFlUUGVEbU5kenF3WG9MQkFtZllTMG4yT1l5dVduWVZKenpXM1FDSTMzT1pwY1NOaEtKb2hyeHhhZG5JTVBPVE9ZQ2RFbkpJSEJubHRieG9wYkRPb3VGa2lYZGl5WHJxUU1xSE8wczhNMW9rOEIwcmVxTU9INldST19FdENK?oc=5
+## 3. Rocket, an Indian rival to Lovable and Replit, is shutting down
+Source: techcrunch.com (reputable)
+Published: 2026-11-29T15:36:00+00:00 | Age: 3.9 hours
+Scanned: 2026-11-29T19:27:01.658304+00:00
+URL: https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
 
-Samsung to unveil its first humanoid robot: Tesla Optimus gets a new rival India Today
-
-## 4. Samsung set to unveil first humanoid robot at CES 2027 - Korea JoongAng Daily
-Source: Korea JoongAng Daily (discovery)
-Published: 2026-11-29T10:13:13+00:00 | Age: 0.5 hours
-Scanned: 2026-11-29T10:42:36.521684+00:00
-URL: https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWxQT0t0Y0IzeDJ5NHpQZnBZRElFVjI0S2ljRFlMRktVWFZ2UHF1T1lvZlVRS1p0bVBxSDJmdUZxZmswWDJ6UHNQZDBjUGdUWUN1WGptV0lZaE5oYWdKVll6WTYwNVplQXAxY2xJZmIxYkJYNFR3VDhpSGpxdm1HZFZxNnRTdWtZQWYxTkx5S0tyT3VJYlh3MXlGY3lROHNTQmp4U3p1dzZCekk?oc=5
-
-Samsung set to unveil first humanoid robot at CES 2027 Korea JoongAng Daily
-
-## 5. Tara Climate Foundation commits US$15 million to tackle Asia energy crisis via agrisolar - The Business Times
-Source: The Business Times (discovery)
-Published: 2026-11-29T07:37:00+00:00 | Age: 3.1 hours
-Scanned: 2026-11-29T10:42:36.521684+00:00
-URL: https://news.google.com/rss/articles/CBMivAFBVV95cUxOSl9aakk1NHBqTGhEN1JydExObEtIbUxCaE96LVR2V0FBejJEdVQ5bFdSNTlUbVNZWUZPX1BBUExLU2RjQV9pVTJiSGZidTNsN0tVd2szS3FoZHFiQW44TGRKNjVHeGZWLUZUeTI4OEhmYUZ1S0hkZ0tRZUtqNEMxU0ZPMUZseUdtaUZjaHl6WUFrc0lEZTZmWE14ZVQ0V3docWxfa1hEYWcwV1NyZ0wzbF9qT3pycFQ5dXRXNw?oc=5
-
-Tara Climate Foundation commits US$15 million to tackle Asia energy crisis via agrisolar The Business Times
+Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.
